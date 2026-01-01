@@ -1,0 +1,126 @@
+study_accession,countries,samples,runs_16S,runs_shotgun,runs_other,first_public,host_status,center_name,study_title
+PRJEB57073,CAF;MDG,2901,2901,0,0,2023-06-02,,UNIVERSITY OF BRITISH COLUMBIA,"We analyzed a total of 1’104 samples representing 212 gastric, 187 duodenal, and 705 fecal samples using a metabarcoding approach targeting the full ITS2 region for fungi, and the V4 hypervariable reg"
+PRJEB24771,MWI,2313,2308,0,1392,2018-02-06,,University of California San Diego Microbiome Initiative;UCSDMI,Legumes and Growth Data
+PRJNA1157371,BFA;GHA;KEN;ZAF,1820,0,1820,0,2025-01-04,,SUB14836945;SUB14841276;SUB14848196;SUB14848216;SUB14849040;SUB14849079,AWI-Gen 2 Microbiome Project
+PRJNA706727,NGA,1667,1667,0,0,2021-03-12,,SUB9200480;SUB9201829;SUB9202455;SUB9202497,MATERNAL HIV INFECTION INFLUENCES THE MICROBIOME OF HIV-EXPOSED UNINFECTED INFANTS
+PRJNA1036533,ETH,1328,1328,0,0,2023-11-08,,SUB13552785;SUB13958690,Gut microbiota patterns associated with duration of diarrhea in children under five years of age in Ethiopia
+PRJNA417939,MLI,1106,0,0,1106,2019-03-06,,,"Characterization of the composition of the human gut microbiome during the course of Plasmodium falciparum infection, episodes of malaria and therapeutic treatment."
+PRJEB51728,ZWE,875,0,1750,0,2023-02-14,,UNIVERSITY OF BRITISH COLUMBIA,Infant stool metagenomic datasets
+PRJNA234437,GMB;KEN;MLI,797,814,0,0,2014-08-11,,University of Maryland,GEMS diarrheal case/control study Targeted Locus (Loci)
+PRJNA547591,CMR,770,590,180,0,2020-03-27,,SUB5754770,"Cameroon, U.S. fecal V4 amplicon sequencing of 16S rRNA and shotgun sequencing"
+PRJEB27517,TZA,738,738,0,0,2018-08-13,,University of California San Diego Microbiome Initiative;UCSDMI,Seasonal Cycling in the Gut Microbiome of the Hadza Hunter-Gatherers of Tanzania
+PRJNA1113165,BFA,736,0,736,0,2024-05-24,,SUB14360128,Misame3 gut metagenomic
+PRJEB38948,MWI,696,696,0,0,2020-11-02,,IMPERIAL COLLEGE LONDON,"Impact of maternal antibodies and infant gut microbiota on the immunogenicity of rotavirus vaccines in African, Indian and European infants: a prospective cohort study"
+PRJNA1156753,UGA,645,645,0,0,2025-09-01,,SUB14690446,Gut microbiome studies on children with severe malaria using 16S rRNA sequencing
+PRJNA1045584,KEN,608,0,0,608,2024-09-11,,SUB14002045,Impact of SARS-CoV-2 in stool sample from women living with HIV and HIV-negative women and their infants.
+PRJEB27868,CAF;MDG,541,541,0,0,2018-09-20,,UNIVERSITY OF BRITISH COLUMBIA,Stunted childhood growth is associated with decompartmentalization of the gastrointestinal tract and overgrowth of oropharyngeal taxa
+PRJNA1139951,MWI,533,0,652,0,2024-08-31,,SUB14623137;SUB15353713,Long read metagenomics
+PRJNA1356541,KEN,511,0,511,0,2026-02-22,,SUB15740066,Metagenomic strain tracking among children in urban and rural communities in low- and middle-income countries.
+PRJNA1129542,GMB,475,946,0,0,2024-12-01,,SUB14565272;SUB15336455,Effect of intra-partum azithromycin on gut microbiome development in early childhood
+PRJNA976299,NGA;ZAF,454,454,0,0,2023-07-09,,SUB13455239;SUB13648674,Longitudinal 16S rRNA gut microbiota data of South African and Nigerian infants
+PRJEB86881,MWI,450,0,0,453,2025-03-24,,UNIVERSITY OF LIVERPOOL,Deep shotgun metagenomics of the gut microbiome in Malawian adults
+PRJNA1249224,CIV,408,0,816,0,2026-05-24,,SUB15244261,Metagenomic Illumina and Nanopore sequencing data of MAC study cohort
+PRJNA1039271,MWI,355,355,0,0,2024-01-28,,SUB13967126,RV3-BB rotavirus vaccine and changes in gut microbiome in Malawian and Indonesian infants
+PRJEB49206,TZA,350,0,387,0,2022-04-01,,Stanford University School of Medicine,Extensive microbial novelty in the Hadza and Nepali gut microbiome reveals how lifestyle impacts composition and function
+PRJNA392012,TZA,350,350,0,0,2017-11-09,,SUB2811677,Seasonal Cycling in the Gut Microbiome of the Hadza Hunter-Gatherers of Tanzania
+PRJNA1305443,BWA;UGA,328,0,328,0,2025-09-21,,SUB15535478,Alterations of gut microbiome in HIV infection and antiretroviral treatment across diverse cohorts
+PRJNA450025,MOZ,312,312,54,0,2019-01-02,,SUB4127606;SUB4157704,Human Fecal Metagenome Metagenome
+PRJEB32077,ZWE,280,280,0,0,2019-06-07,,University of Tromso,16S rRNA amplicon analysis of rectal swab samples form HIV infected children in Zimbabwe
+PRJNA517509,UGA,280,280,0,0,2019-01-29,,SUB4476421,Fecal microbiotia compositions from Ugandan children of 2 and 3 years old
+PRJNA976196,GHA,246,0,246,0,2024-09-29,,SUB13467310,Impact of soymilk-burkina intake on gut microbiome and nutritional status of Ghanaian women
+PRJEB9818,MWI,237,171,320,0,2015-09-11,,Washington University in Saint Louis;WUSL,The gut DNA viromes of Malawian twins discordant for severe acute undernutrition
+PRJNA976942,UGA,236,0,236,0,2023-06-21,,SUB13473254,Air pollution intervention changes the gut microbiome and improves lung symptoms of women in Uganda
+PRJNA1080518,UGA,231,231,0,0,2025-12-22,,SUB14269495,Modelling the gut microbiota of children with malnutrition: in vitro models reveal differences in fermentability of widely consumed carbohydrates
+PRJNA899851,SEN,228,0,0,228,2022-11-16,,SUB12270819,Urbanization restricts gut microbiome diversity and delays its maturation in infants
+PRJNA600229,MDG,222,222,0,0,2021-02-02,,SUB6800358,Parasitism and diet as main drivers of the Malagasy gut microbiome specificity and richness
+PRJNA510835,KEN,211,211,0,0,2018-12-20,,SUB4935050,The impact of anthelmintic treatment on human gut microbiota in western Kenya: Cross-sectional and pre-post deworming comparisons
+PRJEB93790,ETH,199,199,0,0,2025-08-21,,Colgate University;Colgate;Colgate University;PSU,Microbiome responses to anthelmintic treatment in schoolchildren
+PRJNA285808,MLI,199,199,0,0,2015-06-26,,,Gut microbiome composition is associated with malaria infection risk
+PRJEB32880,GHA,198,198,0,0,2019-06-04,,University of California San Diego Microbiome Initiative;UCSDMI,The human microbiome correlates with risk factors for cardiometabolic disease across an epidemiologic transition
+PRJDB10485,GHA,188,188,0,0,2021-03-29,,NIID;National Institute of Infectious Diseases,Dysbiotic fecal microbiome in HIV-1 infected individuals in Ghana
+PRJNA752006,COD,180,0,180,0,2021-08-25,,SUB10108235,Shotgun Metagenomic Sequencing to Examine the Gut Microbiome in Konzo
+PRJNA1222290,MWI;ZWE,178,0,0,178,2025-10-02,,SUB15074772;SUB15094492,BREATHE PROJECT
+PRJNA747761,MOZ,177,0,177,0,2022-01-18,,SUB10047320,"Atlanta, USA and Maputo, Mozambique Children gut microbiome Metagenome"
+PRJNA1476247,UGA,174,0,174,0,2026-06-10,,SUB16232741,Evaluating metagenomic sequencing as a stool-based diagnostic in children with presumptive TB in Uganda Jun 3 26
+PRJEB40733,ZAF,170,170,0,0,2020-10-13,,UNIVERSITY OF THE WITWATERSRAND,Gut Microbiome Profiling of a Rural and Urban South African Cohort Reveals Biomarkers of a Population in Lifestyle Transition
+PRJNA678454,ZAF,168,0,172,0,2021-11-27,,SUB10724629;SUB10903251,Shotgun metagenomic sequencing of stool samples from two South African cohorts
+PRJNA549787,ZAF,165,0,165,0,2019-11-01,,SUB5844947,"South African HIV-exposed, uninfected infant gut microbiomes"
+PRJEB98463,COD,147,147,0,0,2025-10-07,,Microbiota Center Amsterdam,Congo hypertension
+PRJNA876282,GHA,143,143,0,0,2023-03-12,,SUB11976674,Impact of Diabetes on tuberculosis disease and treatment outcome in Ghana
+PRJNA1479947,KEN,142,142,0,0,2026-06-22,,SUB16228086,Maternal HIV Pre-Exposure Prophylaxis Exposure Is Associated with Time-Dependent Alterations in Infant Gut Microbiota and Immune Signaling
+PRJNA980291,BWA,136,0,0,136,2024-02-25,,SUB14152812,Targeted Capture of AMR in children in Botswana
+PRJNA1131762,UGA,126,126,0,0,2025-06-28,,SUB14558296,Gut colonization of Enterococcus species is associated with COVID-19 disease in Uganda
+PRJNA1088637,TZA,124,0,0,124,2024-05-26,,SUB14312419;SUB14857024,"Study of the gut microbiota in mothers and children from the Zanzibar Archipelago (Tanzania): analysis of the associations among microorganisms, food, and helminth infection."
+PRJEB81733,ETH,118,0,118,0,2026-05-13,,WEIZMANN INSTITUE OF SCIENCE,HIV-associated gut microbiome regulates intestinal intra-epithelial lymphocytes and opportunistic infection
+PRJNA521455,ZWE,116,0,116,0,2020-03-23,,SUB5140741,Fecal microbiomes from a Zimbabwean pre-school population
+PRJNA395034,BWA;TZA,114,114,0,0,2019-01-02,,SUB2862680,Population structure of human gut bacteria in a diverse cohort from rural Tanzania and Botswana
+PRJEB52748,KEN,105,0,105,0,2023-03-03,,ADM Biopolis,Gut microbiome function and composition in infants from rural Kenya and association with human milk oligosaccharides
+PRJNA608948,ETH,100,0,0,100,2020-03-23,,SUB6988322,"Prevalence, Diversity, and Co-occurrence of Campylobacter Species in Children from Eastern Ethiopia, and their Association with Environmental Enteric Dysfunction, Diarrhea and Host Microbiome"
+PRJNA1195741,ZAF,100,100,0,0,2025-03-07,,SUB14887367,"Infant gut microbiome sequencing study including mock controls, technical replicates and stool/rectal swab sample pairs"
+PRJNA860001,COD,98,98,0,0,2023-09-02,,SUB11886209,Gut microbiome associations with poliovirus vaccine responses in children in the Democratic Republic of Congo
+PRJNA690543,BFA,90,0,90,0,2021-01-14,,SUB8864046,Human Gut Microbiomes from Burkina Faso
+PRJNA622267,MLI,88,88,0,0,2020-04-14,,SUB7225220,The microbiome of M. africanum versus M. tuberculosis patients
+PRJNA445932,NGA;SDN,87,166,0,87,2018-04-11,,SUB3845906;SUB8227880,16S rDNA profiling and virome sequencing of stool samples from children after the onset of type 1 diabetes
+PRJNA1097510,MOZ,87,89,0,0,2024-04-09,,SUB14365128,Association between gut microbiome and albendazole treatment response in hookworm-infected individuals
+PRJEB15633,GMB,85,0,0,85,2016-11-01,,University of California San Diego Microbiome Initiative;UCSDMI,Growth and Morbidity of Gambian Infants are Influenced by Maternal Milk Oligosaccharides and Infant Gut Microbiota
+PRJNA1186540,ZAF,82,82,0,0,2026-02-07,,SUB15975451,16S rRNA gene sequencing of stool samples from women in the Mamisa Trial
+PRJNA1029329,NAM,81,81,0,0,2023-12-21,,SUB13907275;SUB13909309,Documenting the diversity of the Namibian Juhoansi intestinal microbiome
+PRJEB90430,GHA,79,79,0,0,2025-11-05,,The Microbiota Vault;MV,"Collection Kwarteng Larbi, Ghana, Stool"
+PRJNA741457,CIV,76,76,0,0,2021-06-28,,SUB9907526,Gut microbiota composition associated to commensal and pathogen microorganisms in Cote d'Ivoire
+PRJEB101120,TZA,65,0,65,0,2025-12-31,,Genevia Technologies Oy,Metagenomics of atopic dermatitis
+PRJNA1128723,ZAF,65,0,65,0,2025-01-04,,SUB14646641;SUB14676158,Human gut metagenomes of South African infants
+PRJNA1143669,ZAF,65,0,65,0,2024-08-12,,SUB14627750;SUB14676518,Gut microbiota of neonates exposed to HIV
+PRJEB62041,MWI,61,0,61,0,2023-05-17,,UNIVERSITY OF LIVERPOOL,Rotavirus Vaccine Immunogenicity (RoVI) shotgun metagenomics
+PRJNA400325,NGA,61,61,0,0,2018-12-07,,SUB2984091,"The gut microbiota, diabetes, and the elderly"
+PRJNA746094,EGY,59,0,0,59,2022-06-20,,SUB9954411,Multi-omics signature of Autism Spectral Disorder reveals novel microbial macromolecules
+PRJEB27005,CMR,57,0,57,0,2019-01-30,,ALFRED WEGENER INSTITUTE FOR POLAR AND MARINE RESE,Gut metagenomes of rural populations in Cameroon
+PRJEB94106,ZMB,53,53,0,0,2026-02-28,,Tropical Gastroenterology and Nutrition Group;TROPGAN,BEECH Microbiome
+PRJNA1054999,NGA,52,52,0,0,2023-12-22,,SUB14101604,Pepper Power: Short-term Impact of Pepper Consumption on the Gut Bacteriome Composition in Healthy Volunteers
+PRJNA400332,NGA,50,50,0,0,2017-11-03,,SUB2984130,Gut Microbiome of the Fulani Nomadic Pastoralists
+PRJNA526732,NGA,49,49,0,0,2019-03-14,,SUB5308357,Urogenital schistosomiasis is associated with signatures of microbiome dysbiosis in Nigerian adolescents
+PRJNA774503,EGY,49,49,0,0,2022-03-18,,SUB10515250,Gut microbiome in obese Egyptian children
+PRJNA353874,MWI,48,0,0,48,2017-10-04,,,Homo sapiens Metagenome
+PRJNA588353,SDN,46,48,0,0,2020-11-09,,SUB6492195,Comparative analysis of gut microbiome among type 2 diabetes mellitus and healthy individuals
+PRJNA681600,NGA;SDN;TZA,46,46,0,0,2022-02-16,,SUB8656441,Blastocystis in the gut microbiome of children and young persons from six countries of three continents
+PRJNA483794,MWI,46,136,0,0,2018-08-04,,SUB4357382,Eukaryotic and bacterial gut microbiome of children with Severe Acute Malnutrition
+PRJNA529124,GHA,44,0,44,0,2019-03-28,,SUB5364818,Metagenomic sequencing of stool samples from Ghanaian individuals
+PRJNA1422631,CMR,40,0,40,0,2026-04-19,,SUB16015499,human gut metagenome Raw sequence reads
+PRJNA392180,TZA,40,0,40,0,2017-11-09,,SUB2817117,Seasonal Cycling in the Gut Microbiome of the Hadza Hunter-Gatherers of Tanzania
+PRJNA971350,ZAF,39,39,0,0,2023-09-02,,SUB13314385;SUB13315363,Influence of maternal HIV exposure on infant gut microbiota
+PRJNA356629,ZAF,38,38,0,0,2018-01-02,,SUB2177857,Atopic dermatitis and food sensitization in South African toddlers role of fiber and gut microbiota
+PRJNA762668,TUN,33,0,33,0,2022-04-08,,SUB10254776,Longitudinal and comparative analysis of Tunisian newborns gut microbiota according to delivery mode
+PRJNA871997,TUN,33,33,0,0,2023-09-24,,SUB11967525,human gut metagenome Raw sequence reads
+PRJNA1287223,TUN,33,0,33,0,2025-07-13,,SUB15410137,Human Gut Microbiome
+PRJNA1038719,EGY,31,31,0,0,2024-03-24,,SUB13932336,The gut microbiome of Systemic Lupus Erythematosus Egyptian patients
+PRJNA1219991,EGY,29,29,0,0,2025-02-08,,SUB15039509,Gut Microbiome in Egyptian patients with colorectal cancer
+PRJNA415207,ETH,29,0,0,29,2017-10-21,,,Viral metagenome of children stool sample from Ethiopia
+PRJEB67451,ZAF,28,0,28,0,2023-10-24,,Technical University of Munich;HMGU,African-Alaskan virome project
+PRJNA278393,TZA,27,0,27,0,2015-06-05,,University of Bologna,Metagenome sequencing of the Hadza hunter-gatherer gut microbiota.
+PRJNA1158339,EGY,26,26,0,0,2025-10-02,,SUB14705596,Changes in Gut Microbial Diversity and Correlation with Clinical Outcome in Children with Acute Myeloid Leukemia Receiving Induction Chemotherapy
+PRJEB94105,ZMB,24,24,0,0,2026-02-28,,Tropical Gastroenterology and Nutrition Group;TROPGAN,Malnutrition Enteropathy
+PRJNA935773,NGA,24,0,0,24,2023-02-27,,SUB12874291,Effects of Annona muricata fruit juice on gut microbiome of under-five years with acute watery diarrhea?
+PRJNA1480049,GHA,24,24,0,0,2026-06-20,,SUB16271976,Rapid human gut colonisation by a multi-strain Limosilactobacillus fermentum complex
+PRJNA353065,GHA,24,24,0,0,2016-12-19,,,16S rRNA gene Raw sequence reads
+PRJNA1260441,NGA,20,0,20,0,2025-05-28,,SUB15303454,Comparative evaluation of DNA extraction protocols for neonatal gut microbiota profiling in a resource-limited setting
+PRJNA394687,MLI;MOZ,18,0,18,0,2017-12-10,,SUB2859211,Confirmation of Shigella detection in culture negative PCR positive diarrheal cases using a metagenomic approach
+PRJNA702535,EGY,16,16,0,0,2021-05-10,,SUB9080743,Azo-reducing activity of the fecal microbiota of healthy adults.
+PRJEB2079,BFA,14,0,0,14,2010-03-30,,Dept. of Preclinical and Clinical Pharmacology - Florence - Italy;DPC-Pharma,The Dominant Role of Diet on Gut Microbiota: Comparative Study in Children from Europe and Rural Africa
+PRJNA1081185,CMR,14,0,0,14,2024-03-01,,SUB14269101,"Disturbances of gut microbiota potentially associated with metabolic syndrome among HIV-infected patients on antiretroviral therapy in Bafoussam Regional Hospital, Cameroon"
+PRJNA768833,KEN,12,0,12,0,2022-02-02,,SUB10430601,Metagenomic Sequencing of Rural Kenyan Fecal Samples
+PRJNA1102671,ZAF,11,0,11,0,2025-06-23,,SUB14391593,"High detection frequency of vaccine-associated polioviruses and non-polio enteroviruses in stools of asymptomatic infants from the Free State Province, South Africa."
+PRJNA1111117,EGY,11,0,0,11,2024-07-29,,SUB14427526,metagenomic Characterization of Probiotic Bacteria from Egyptian Infants
+PRJNA1293299,CIV,11,11,0,0,2025-07-27,,SUB15465797,Human Gut Microbiota Profiles related to Mediterranean and West African diets and Association with Blasto-cystis subtypes
+PRJNA1045996,DZA,10,10,0,0,2024-08-02,,SUB14001478,Gut microbiota in obese and normal weight Algerian women
+PRJNA545788,EGY,10,10,0,0,2019-08-23,,SUB5711671;SUB5711675,human gut metagenome Raw sequence reads
+PRJNA929356,NGA,9,0,9,0,2023-01-31,,SUB12627671,Surveillance of enteric pathogens from human stool
+PRJNA611518,NGA,8,8,0,0,2020-03-23,,SUB7133845,GUT MICROBIOME OF DIARRHOEIC CHILDREN IN SOUTHWEST NIGERIA
+PRJNA728736,MAR,7,7,0,0,2021-07-04,,SUB9611035,Moroccan Covid-19 Gut Microbiome
+PRJEB50977,ZAF,6,0,12,0,2023-10-10,,European Molecular Biology Laboratory;EMBL,"A large-sale meta-analysis of C. difficile prevalence across age, geography, health and disease."
+PRJNA1000308,NGA,6,6,0,0,2023-08-01,,SUB13720429,Microbial Community Composition and Structure of the Microbiota of Children under 5 Years Presenting with Sepsis
+PRJNA407815,LBR,4,0,4,0,2017-09-30,,,Microbiome and Worm Infection
+PRJNA1014741,EGY,3,0,0,3,2024-10-27,,SUB13827457,Human metagenome of obese individuals or smokers
+PRJNA1075677,NGA,3,0,3,0,2024-05-12,,SUB14256000;SUB14406616;SUB14438950,Evolution of gut microbiome in gastroenteritis patients
+PRJNA684904,ZAF,2,0,2,0,2021-01-04,,SUB8727566;SUB8754676,human gut metagenome Genome sequencing and assembly
+PRJEB8201,EGY,1,0,1,0,2017-01-13,,WRIGHT STATE UNIVERSITY,Comparison of distal gut microbiota structure and function in US and Egyptian children
+PRJNA589500,ZAF,1,100,0,0,2019-11-17,,SUB6545377,South African human gut microbiome Metagenome
+PRJNA244107,TZA,1,1,0,0,2015-06-05,,Western University,Fecal

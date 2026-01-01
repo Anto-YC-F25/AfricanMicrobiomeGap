@@ -1,0 +1,126 @@
+study_accession,population_type,disease_or_population,disease_sources,medication_recorded,antibiotic_recorded,clinical_outcome_recorded,design,pre_post_treatment,sequencing_method,metadata_completeness,gate1,gate2,gate3,gate4,gate5,gate6,exposure_source,outcome_source,pmid,treatment_detail
+PRJEB57073,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=Malnutrition/growth,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,37680753,
+PRJEB24771,clinical,malnutrition,agent=malnutrition|profile=healthy or control|focus=Malnutrition/growth,yes,yes,yes,longitudinal,no,16S,3,yes,yes,yes,yes,no,no,ena,paper,36316342,"dietary legume intervention, not a drug"
+PRJNA1157371,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,42517623,
+PRJNA706727,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,longitudinal,no,16S,1,yes,yes,yes,yes,no,no,paper,paper,35414043,antiretroviral drugs measured in breast milk and related to Bifidobacterium abundance
+PRJNA1036533,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,39223134,
+PRJNA417939,clinical,malaria,agent=malaria|profile=malaria|focus=Malaria,yes,no,yes,longitudinal,yes,other,1,yes,yes,yes,yes,yes,no,paper,paper,39500866,stool sampled before and after antimalarial treatment
+PRJEB51728,clinical,malnutrition,agent=malnutrition|profile=unrecorded|focus=HIV,yes,no,yes,longitudinal,no,shotgun,2,yes,yes,yes,yes,no,no,paper,paper,,"water, sanitation and feeding interventions, not a drug"
+PRJNA234437,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,24995464,
+PRJNA547591,clinical,helminth,agent=helminth|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,multiomic,1,yes,yes,no,no,no,no,paper,paper,32450885,
+PRJEB27517,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=diabetes,no,no,no,longitudinal,no,16S,1,yes,no,no,no,no,no,paper,paper,28839072,
+PRJNA1113165,clinical,malnutrition,agent=malnutrition|profile=healthy or control|focus=maternal/infant,yes,no,no,longitudinal,no,shotgun,1,yes,yes,yes,no,no,no,paper,paper,40102379,"balanced energy-protein supplement, not a drug"
+PRJEB38948,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,yes,no,yes,longitudinal,no,16S,2,yes,yes,yes,yes,no,no,paper,paper,34911947,"oral rotavirus vaccine response, shedding and seroconversion"
+PRJNA1156753,clinical,malaria,agent=malaria|profile=malaria|focus=Malaria,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,41173910,
+PRJNA1045584,clinical,COVID-19,agent=COVID-19|profile=HIV|focus=HIV,no,no,yes,longitudinal,no,other,1,yes,yes,no,no,no,no,paper,paper,39185682,
+PRJEB27868,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=enteric infection,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,30126990,
+PRJNA1139951,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=Malnutrition/growth,no,no,no,cross_sectional,no,shotgun,2,yes,yes,no,no,no,no,paper,paper,42505832,
+PRJNA1356541,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=maternal/infant,no,no,yes,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,,
+PRJNA1129542,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=enteric infection,yes,yes,yes,longitudinal,no,16S,1,yes,no,no,no,no,no,paper,paper,40783383,"2 g oral azithromycin or placebo during labour, gut effects followed to age three"
+PRJNA976299,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,longitudinal,no,16S,2,yes,yes,yes,yes,no,no,paper,paper,38230936,tetanus toxoid vaccine antibody response
+PRJEB86881,clinical,other infection,agent=other infection|profile=unrecorded|focus=enteric infection,yes,yes,yes,longitudinal,yes,other,1,yes,yes,yes,yes,yes,no,paper,paper,,"ceftriaxone and other agents, off-target effect on composition and resistome measured pre, during and post exposure"
+PRJNA1249224,clinical,helminth,agent=helminth|profile=healthy or control|focus=unknown,yes,yes,no,longitudinal,no,shotgun,1,yes,yes,yes,no,no,no,paper,paper,,"albendazole, ivermectin-albendazole and moxidectin-albendazole arms with dose-dependent off-target effects"
+PRJNA1039271,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=vaccine response,yes,no,yes,longitudinal,no,16S,1,yes,yes,yes,yes,no,no,ena,paper,40210877,"RV3-BB vaccine take, shedding and IgA seroconversion"
+PRJEB49206,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=diabetes,no,no,yes,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,37348505,
+PRJNA392012,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=diabetes,no,no,no,longitudinal,no,16S,0,yes,no,no,no,no,no,paper,paper,28839072,
+PRJNA1305443,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,cross_sectional,no,shotgun,1,yes,yes,yes,yes,no,no,ena,paper,,changes linked to specific antiretroviral medications
+PRJNA450025,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,longitudinal,no,multiomic,1,yes,yes,yes,yes,no,no,paper,paper,31078141,chronically infected subjects treated with antiretrovirals or not
+PRJEB32077,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,cross_sectional,no,16S,1,yes,yes,yes,yes,no,no,paper,paper,31549151,prolonged antiretroviral therapy associated with richer microbiota
+PRJNA517509,clinical,malnutrition,agent=malnutrition|profile=unrecorded|focus=Malnutrition/growth,no,no,yes,longitudinal,no,16S,2,yes,yes,no,no,no,no,paper,paper,34149673,
+PRJNA976196,clinical,malnutrition,agent=malnutrition|profile=unrecorded|focus=diabetes,yes,no,yes,longitudinal,no,shotgun,2,yes,yes,yes,yes,no,no,paper,paper,,"food intervention, not a drug"
+PRJEB9818,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=Malnutrition/growth,yes,no,yes,longitudinal,yes,multiomic,1,yes,yes,yes,yes,yes,no,paper,paper,26351661,"sampled before, during and after ready-to-use therapeutic food, which did not repair the deficit"
+PRJNA976942,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=healthy or control,yes,no,yes,longitudinal,no,shotgun,2,yes,no,no,no,no,no,paper,paper,42148043,"solar lighting intervention, not a drug"
+PRJNA1080518,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=Malnutrition/growth,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA899851,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=diabetes,no,no,yes,longitudinal,no,other,1,yes,no,no,no,no,no,paper,paper,37876823,
+PRJNA600229,clinical,helminth,agent=helminth|profile=healthy or control|focus=enteric infection,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,34480059,
+PRJNA510835,clinical,helminth,agent=helminth|profile=helminth|focus=helminth,yes,yes,yes,longitudinal,yes,16S,2,yes,yes,yes,yes,yes,yes,paper,paper,31015324,"albendazole therapy with sampling at three weeks and three months, including effects in uninfected participants"
+PRJEB93790,clinical,helminth,agent=helminth|profile=helminth|focus=helminth,yes,yes,yes,longitudinal,no,16S,2,yes,yes,yes,yes,no,no,paper,paper,,gut microbiome one year after anthelmintic administration
+PRJNA285808,clinical,malaria,agent=malaria|profile=malaria|focus=Malaria,no,no,yes,longitudinal,no,16S,1,yes,yes,no,no,no,no,paper,paper,26296559,
+PRJEB32880,clinical,obesity or metabolic,agent=obesity or metabolic|profile=unrecorded|focus=diabetes,no,no,yes,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,31339887,
+PRJDB10485,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,cross_sectional,no,16S,3,yes,yes,yes,yes,no,no,ena,paper,34084754,participants under antiretroviral therapy
+PRJNA752006,clinical,malnutrition,agent=malnutrition|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,34508085,
+PRJNA1222290,clinical,HIV,agent=HIV|profile=unrecorded|focus=HIV,yes,yes,no,longitudinal,no,other,2,yes,yes,yes,no,no,no,paper,paper,40616901,"48 weeks of weekly azithromycin against placebo, with effects persisting six months after cessation"
+PRJNA747761,clinical,enteric infection,agent=enteric infection|profile=unrecorded|focus=unknown,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,37938667,
+PRJNA1476247,clinical,tuberculosis,agent=tuberculosis|profile=tuberculosis|focus=tuberculosis,no,no,no,cross_sectional,no,shotgun,2,yes,yes,no,no,no,no,paper,paper,,
+PRJEB40733,clinical,obesity or metabolic,agent=obesity or metabolic|profile=enteric infection|focus=HIV,no,no,no,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,33129264,
+PRJNA678454,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,shotgun,0,yes,no,no,no,no,no,paper,paper,35194028,
+PRJNA549787,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,yes,yes,longitudinal,no,shotgun,1,yes,yes,yes,yes,no,no,paper,paper,31832638,"randomised cotrimoxazole prophylaxis, resistome and diversity endpoints"
+PRJEB98463,clinical,cardiovascular,agent=cardiovascular|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,42191436,
+PRJNA876282,clinical,tuberculosis,agent=tuberculosis|profile=tuberculosis|focus=diabetes,yes,no,yes,longitudinal,yes,16S,1,yes,yes,yes,yes,yes,no,paper,ena,,"sampled before and after the intensive phase of anti-tuberculosis therapy, with anti-tuberculosis drug pharmacokinetics an aim of the parent study"
+PRJNA1479947,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,longitudinal,no,16S,1,yes,yes,yes,yes,no,no,paper,paper,,in-utero and early-life exposure to pre-exposure prophylaxis related to microbiota and immune signalling
+PRJNA980291,clinical,enteric infection,agent=enteric infection|profile=unrecorded|focus=enteric infection,yes,yes,yes,longitudinal,yes,other,1,yes,yes,yes,yes,yes,no,paper,paper,39052715,"three-day azithromycin against supportive care, resistome compared at baseline and 60 days"
+PRJNA1131762,clinical,COVID-19,agent=COVID-19|profile=COVID-19|focus=healthy or control,no,no,yes,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,39905557,
+PRJNA1088637,clinical,helminth,agent=helminth|profile=helminth|focus=Malnutrition/growth,no,no,yes,cross_sectional,no,other,1,yes,yes,no,no,no,no,paper,paper,39683417,
+PRJEB81733,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA521455,clinical,helminth,agent=helminth|profile=malnutrition|focus=unknown,yes,yes,no,cross_sectional,no,shotgun,2,yes,yes,yes,no,no,no,ena,paper,32242065,
+PRJNA395034,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,16S,0,yes,no,no,no,no,no,paper,paper,30665461,
+PRJEB52748,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=maternal/infant,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,36794816,
+PRJNA608948,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,no,no,yes,cross_sectional,no,other,2,yes,yes,no,no,no,no,paper,paper,32351922,
+PRJNA1195741,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=maternal/infant,no,no,yes,cross_sectional,no,16S,2,yes,no,no,no,no,no,paper,paper,40166373,
+PRJNA860001,healthy,healthy or control,agent=healthy or control|profile=malnutrition|focus=vaccine response,yes,no,yes,cross_sectional,no,16S,1,yes,no,no,no,no,no,paper,paper,,oral polio vaccine serological response
+PRJNA690543,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,shotgun,0,yes,no,no,no,no,no,paper,paper,33462272,
+PRJNA622267,clinical,tuberculosis,agent=tuberculosis|profile=tuberculosis|focus=tuberculosis,yes,no,no,longitudinal,yes,16S,2,yes,yes,yes,no,no,no,paper,paper,32401750,"assessed at diagnosis and two months after starting anti-tuberculosis therapy, with the Enterobacteriaceae rise reversed by treatment"
+PRJNA445932,clinical,diabetes,agent=diabetes|profile=diabetes|focus=diabetes,no,no,yes,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,34384477,
+PRJNA1097510,clinical,helminth,agent=helminth|profile=helminth|focus=helminth,yes,yes,yes,longitudinal,no,16S,1,yes,yes,yes,yes,no,no,paper,ena,39267171,"baseline microbiota against albendazole cure, a 49.4 per cent cure rate treated as the outcome"
+PRJEB15633,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=Malnutrition/growth,no,no,yes,longitudinal,no,other,1,yes,no,no,no,no,no,paper,paper,33005310,
+PRJNA1186540,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=unknown,yes,no,no,longitudinal,no,16S,1,yes,no,no,no,no,no,paper,paper,41879065,"fermented grain beverage, not a drug"
+PRJNA1029329,healthy,healthy or control,agent=healthy or control|profile=tuberculosis|focus=healthy or control,yes,yes,no,cross_sectional,no,16S,2,yes,no,no,no,no,no,ena,paper,38244196,
+PRJEB90430,clinical,helminth,agent=helminth|profile=healthy or control|focus=Malaria,yes,no,no,cross_sectional,no,16S,2,yes,yes,yes,no,no,no,ena,paper,,
+PRJNA741457,clinical,enteric infection,agent=enteric infection|profile=other infection|focus=enteric infection,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,34442844,
+PRJEB101120,clinical,allergy or atopy,agent=allergy or atopy|profile=healthy or control|focus=healthy or control,no,no,no,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,42517538,
+PRJNA1128723,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=maternal/infant,no,no,yes,longitudinal,no,shotgun,1,yes,no,no,no,no,no,paper,paper,40586263,
+PRJNA1143669,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,39707483,
+PRJEB62041,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=vaccine response,yes,no,yes,longitudinal,no,shotgun,2,yes,yes,yes,yes,no,no,paper,paper,37980461,oral rotavirus vaccine seroconversion
+PRJNA400325,clinical,diabetes,agent=diabetes|profile=diabetes|focus=diabetes,no,no,no,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA746094,clinical,neurodevelopmental,agent=neurodevelopmental|profile=healthy or control|focus=healthy or control,no,no,yes,cross_sectional,no,other,2,yes,yes,no,no,no,no,paper,paper,39870302,
+PRJEB27005,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,30726303,
+PRJEB94106,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=Malnutrition/growth,yes,no,yes,longitudinal,no,16S,1,yes,yes,yes,yes,no,no,paper,paper,,"children declared non-responsive to nutritional supplementation were referred for endoscopy, making treatment response the selection criterion"
+PRJNA1054999,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=enteric infection,yes,no,yes,longitudinal,no,16S,1,yes,no,no,no,no,no,paper,paper,39686991,"food intervention, not a drug"
+PRJNA400332,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,16S,0,yes,no,no,no,no,no,paper,paper,31572342,
+PRJNA526732,clinical,helminth,agent=helminth|profile=helminth|focus=helminth,no,no,yes,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,30696838,
+PRJNA774503,clinical,obesity or metabolic,agent=obesity or metabolic|profile=obesity or metabolic|focus=diabetes,no,no,no,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,37305030,
+PRJNA353874,clinical,malnutrition,agent=malnutrition|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,other,1,yes,yes,no,no,no,no,paper,paper,28152382,
+PRJNA588353,clinical,diabetes,agent=diabetes|profile=diabetes|focus=diabetes,yes,no,yes,cross_sectional,no,16S,2,yes,yes,yes,yes,no,no,paper,paper,33062716,"metformin, glimepiride and non-therapeutic subgroups compared, with agents partly restoring richness"
+PRJNA681600,healthy,healthy or control,agent=healthy or control|profile=diabetes|focus=unknown,no,no,no,cross_sectional,no,16S,2,yes,no,no,no,no,no,paper,paper,34384477,
+PRJNA483794,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=Malnutrition/growth,no,no,no,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,30572961,
+PRJNA529124,healthy,unknown,agent=unknown|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,shotgun,0,yes,no,no,no,no,no,paper,paper,37596617,
+PRJNA1422631,clinical,helminth,agent=helminth|profile=unrecorded|focus=helminth,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA392180,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=diabetes,no,no,no,longitudinal,no,shotgun,0,yes,no,no,no,no,no,paper,paper,28839072,
+PRJNA971350,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,yes,no,longitudinal,no,16S,1,yes,yes,yes,no,no,no,paper,paper,41852690,"maternal cotrimoxazole prophylaxis assessed, with no detectable effect"
+PRJNA356629,clinical,allergy or atopy,agent=allergy or atopy|profile=unrecorded|focus=maternal/infant,no,no,no,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,28583264,
+PRJNA762668,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=maternal/infant,no,no,no,longitudinal,no,shotgun,1,yes,no,no,no,no,no,paper,paper,35547149,
+PRJNA871997,clinical,diabetes,agent=diabetes|profile=diabetes|focus=diabetes,no,no,yes,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,37669144,
+PRJNA1287223,healthy,unknown,agent=unknown|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,shotgun,0,yes,no,no,no,no,no,paper,paper,,
+PRJNA1038719,clinical,autoimmune,agent=autoimmune|profile=healthy or control|focus=unknown,yes,no,yes,cross_sectional,no,16S,1,yes,yes,yes,yes,no,no,paper,paper,39966979,"azathioprine, cyclophosphamide and prednisolone dose each associated with distinct taxa"
+PRJNA1219991,clinical,cancer,agent=cancer|profile=cancer|focus=cancer,no,no,no,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,42131203,
+PRJNA415207,healthy,healthy or control,agent=healthy or control|profile=enteric infection|focus=unknown,yes,no,no,longitudinal,no,other,1,yes,no,no,no,no,no,paper,paper,30114205,"water infrastructure intervention, not a drug"
+PRJEB67451,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=unknown,no,no,no,cross_sectional,no,shotgun,0,yes,no,no,no,no,no,paper,paper,38643180,
+PRJNA278393,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=diabetes,no,no,no,cross_sectional,no,shotgun,0,yes,no,no,no,no,no,paper,paper,35840779,
+PRJNA1158339,clinical,cancer,agent=cancer|profile=cancer|focus=cancer,yes,no,yes,longitudinal,yes,16S,1,yes,yes,yes,yes,yes,no,paper,ena,41007040,"sampled before chemotherapy, during febrile neutropenia and at recovery, with diversity loss only partly restored"
+PRJEB94105,clinical,malnutrition,agent=malnutrition|profile=malnutrition|focus=enteric infection,yes,no,yes,longitudinal,no,16S,1,yes,yes,yes,yes,no,no,paper,paper,38632262,"four drug arms, bovine colostrum, N-acetyl glucosamine, subcutaneous teduglutide and budesonide, against standard care, with a faecal biomarker endpoint"
+PRJNA935773,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,yes,no,yes,longitudinal,no,other,1,yes,yes,yes,yes,no,no,paper,paper,,"fruit juice intervention, not a drug"
+PRJNA1480049,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=unknown,no,no,no,longitudinal,no,16S,1,yes,no,no,no,no,no,paper,paper,,
+PRJNA353065,clinical,enteric infection,agent=enteric infection|profile=other infection|focus=unknown,no,no,no,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,34463609,
+PRJNA1260441,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=maternal/infant,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,,
+PRJNA394687,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,29118177,
+PRJNA702535,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=healthy or control,yes,no,no,cross_sectional,no,16S,2,yes,no,no,no,no,no,paper,paper,34625106,"microbial drug-activating enzyme activity measured per participant, framed explicitly as pharmacomicrobiomics and toxicomicrobiomics"
+PRJEB2079,healthy,healthy or control,agent=healthy or control|profile=malnutrition|focus=enteric infection,yes,no,no,cross_sectional,no,other,2,yes,no,no,no,no,no,ena,paper,31451108,
+PRJNA1081185,clinical,HIV,agent=HIV|profile=HIV|focus=HIV,yes,no,yes,cross_sectional,no,other,1,yes,yes,yes,yes,no,no,paper,paper,40089790,"all participants on antiretroviral therapy, with metabolic syndrome as the contrast"
+PRJNA768833,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,,
+PRJNA1102671,healthy,healthy or control,agent=healthy or control|profile=healthy or control|focus=enteric infection,yes,no,yes,longitudinal,no,shotgun,1,yes,no,no,no,no,no,paper,paper,38792747,oral polio vaccine strains detected in line with the vaccination schedule
+PRJNA1111117,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=maternal/infant,no,no,no,cross_sectional,no,other,1,yes,no,no,no,no,no,paper,paper,,
+PRJNA1293299,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,16S,1,yes,no,no,no,no,no,paper,paper,41010476,
+PRJNA1045996,clinical,obesity or metabolic,agent=obesity or metabolic|profile=obesity or metabolic|focus=diabetes,no,no,no,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA545788,clinical,cancer,agent=cancer|profile=cancer|focus=unknown,yes,no,yes,longitudinal,yes,16S,1,yes,yes,yes,yes,yes,no,paper,paper,31579590,"before and after pelvic radiotherapy, with responders separated from non-responders"
+PRJNA929356,healthy,healthy or control,agent=healthy or control|profile=other infection|focus=enteric infection,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,37111480,
+PRJNA611518,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,no,no,yes,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA728736,clinical,COVID-19,agent=COVID-19|profile=COVID-19|focus=unknown,no,no,yes,cross_sectional,no,16S,2,yes,yes,no,no,no,no,paper,paper,35674437,
+PRJEB50977,clinical,enteric infection,agent=enteric infection|profile=obesity or metabolic|focus=diabetes,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA1000308,clinical,other infection,agent=other infection|profile=other infection|focus=enteric infection,no,no,no,cross_sectional,no,16S,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA407815,clinical,helminth,agent=helminth|profile=other infection|focus=unknown,yes,no,yes,longitudinal,no,shotgun,1,yes,yes,yes,yes,no,no,paper,paper,29486796,"longitudinal samples from a double-blind randomised deworming trial, with self-clearance separated from persistent infection"
+PRJNA1014741,clinical,obesity or metabolic,agent=obesity or metabolic|profile=obesity or metabolic|focus=diabetes,no,no,no,cross_sectional,no,other,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA1075677,clinical,enteric infection,agent=enteric infection|profile=other infection|focus=enteric infection,no,no,no,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,,
+PRJNA684904,clinical,enteric infection,agent=enteric infection|profile=enteric infection|focus=enteric infection,no,no,yes,cross_sectional,no,shotgun,1,yes,yes,no,no,no,no,paper,paper,33986083,
+PRJEB8201,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,shotgun,1,yes,no,no,no,no,no,paper,paper,,
+PRJNA589500,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=healthy or control,no,no,no,cross_sectional,no,16S,0,yes,no,no,no,no,no,paper,paper,32807105,
+PRJNA244107,healthy,healthy or control,agent=healthy or control|profile=unrecorded|focus=unknown,yes,no,yes,longitudinal,no,16S,1,yes,no,no,no,no,no,paper,paper,25293764,"randomised probiotic yoghurt against milk or no intervention, with blood mercury and arsenic as the outcome"

@@ -1,0 +1,218 @@
+{
+  "rf": {
+    "us_loso_mean": 0.7131325163559122,
+    "us_full_cv": 0.8040126504577119,
+    "us_to_africa_mean": 0.40577485380116957,
+    "us_to_amsterdam": 0.4766260162601626,
+    "africa_loso_mean": 0.5505957602339182,
+    "africa_cv": 0.7685968137254903,
+    "delta_us_minus_africa_transfer": 0.30735766255474267,
+    "us_loso_cells": [
+      {
+        "held_out": "aurora",
+        "auroc": 0.784438775510204,
+        "n_test": 217
+      },
+      {
+        "held_out": "san_diego",
+        "auroc": 0.6930076978133537,
+        "n_test": 837
+      },
+      {
+        "held_out": "boston",
+        "auroc": 0.6619510757441791,
+        "n_test": 233
+      }
+    ],
+    "us_to_africa_cells": [
+      {
+        "name": "us_full_to_botswana_rf",
+        "auroc": 0.562938596491228,
+        "ci": [
+          0.4767936312899905,
+          0.6540069406495369
+        ]
+      },
+      {
+        "name": "us_full_to_uganda_rf",
+        "auroc": 0.24861111111111112,
+        "ci": [
+          0.1785691324780289,
+          0.32930978260869564
+        ]
+      }
+    ],
+    "africa_loso_cells": [
+      {
+        "held_out": "botswana",
+        "auroc": 0.5460526315789475
+      },
+      {
+        "held_out": "uganda",
+        "auroc": 0.5551388888888888
+      }
+    ]
+  },
+  "xgb": {
+    "us_loso_mean": 0.6760466217230704,
+    "us_full_cv": 0.7843724145293443,
+    "us_to_africa_mean": 0.4133369883040936,
+    "us_to_amsterdam": 0.5299070847851336,
+    "africa_loso_mean": 0.5940899122807017,
+    "africa_cv": 0.7971507352941177,
+    "delta_us_minus_africa_transfer": 0.2627096334189768,
+    "us_loso_cells": [
+      {
+        "held_out": "aurora",
+        "auroc": 0.7427721088435374,
+        "n_test": 217
+      },
+      {
+        "held_out": "san_diego",
+        "auroc": 0.6721198930778107,
+        "n_test": 837
+      },
+      {
+        "held_out": "boston",
+        "auroc": 0.6132478632478632,
+        "n_test": 233
+      }
+    ],
+    "us_to_africa_cells": [
+      {
+        "name": "us_full_to_botswana_xgb",
+        "auroc": 0.5723684210526316,
+        "ci": [
+          0.4885590019042888,
+          0.6570547193631215
+        ]
+      },
+      {
+        "name": "us_full_to_uganda_xgb",
+        "auroc": 0.25430555555555556,
+        "ci": [
+          0.1753776597321005,
+          0.3368229166666667
+        ]
+      }
+    ],
+    "africa_loso_cells": [
+      {
+        "held_out": "botswana",
+        "auroc": 0.6031798245614035
+      },
+      {
+        "held_out": "uganda",
+        "auroc": 0.5850000000000001
+      }
+    ]
+  },
+  "hgb": {
+    "us_loso_mean": 0.6849554338589464,
+    "us_full_cv": 0.7692452427339934,
+    "us_to_africa_mean": 0.3950036549707603,
+    "us_to_amsterdam": 0.5579268292682927,
+    "africa_loso_mean": 0.5456652046783625,
+    "africa_cv": 0.8113051470588235,
+    "delta_us_minus_africa_transfer": 0.28995177888818613,
+    "us_loso_cells": [
+      {
+        "held_out": "aurora",
+        "auroc": 0.752891156462585,
+        "n_test": 217
+      },
+      {
+        "held_out": "san_diego",
+        "auroc": 0.6546866098946846,
+        "n_test": 837
+      },
+      {
+        "held_out": "boston",
+        "auroc": 0.6472885352195696,
+        "n_test": 233
+      }
+    ],
+    "us_to_africa_cells": [
+      {
+        "name": "us_full_to_botswana_hgb",
+        "auroc": 0.5723684210526316,
+        "ci": [
+          0.4883645697822268,
+          0.6625940993027785
+        ]
+      },
+      {
+        "name": "us_full_to_uganda_hgb",
+        "auroc": 0.21763888888888888,
+        "ci": [
+          0.15083671171171167,
+          0.29702449449284885
+        ]
+      }
+    ],
+    "africa_loso_cells": [
+      {
+        "held_out": "botswana",
+        "auroc": 0.5668859649122808
+      },
+      {
+        "held_out": "uganda",
+        "auroc": 0.5244444444444444
+      }
+    ]
+  },
+  "l1": {
+    "us_loso_mean": 0.687824042694047,
+    "us_full_cv": 0.7420894606207797,
+    "us_to_africa_mean": 0.3752777777777778,
+    "us_to_amsterdam": 0.6210801393728222,
+    "africa_loso_mean": 0.5675657894736843,
+    "africa_cv": 0.6575367647058823,
+    "delta_us_minus_africa_transfer": 0.31254626491626913,
+    "us_loso_cells": [
+      {
+        "held_out": "aurora",
+        "auroc": 0.7594387755102041,
+        "n_test": 217
+      },
+      {
+        "held_out": "san_diego",
+        "auroc": 0.6523239508625349,
+        "n_test": 837
+      },
+      {
+        "held_out": "boston",
+        "auroc": 0.6517094017094017,
+        "n_test": 233
+      }
+    ],
+    "us_to_africa_cells": [
+      {
+        "name": "us_full_to_botswana_l1",
+        "auroc": 0.5479166666666667,
+        "ci": [
+          0.47213569176785236,
+          0.6434636118598382
+        ]
+      },
+      {
+        "name": "us_full_to_uganda_l1",
+        "auroc": 0.2026388888888889,
+        "ci": [
+          0.13887782301718665,
+          0.27185592738964565
+        ]
+      }
+    ],
+    "africa_loso_cells": [
+      {
+        "held_out": "botswana",
+        "auroc": 0.5192982456140351
+      },
+      {
+        "held_out": "uganda",
+        "auroc": 0.6158333333333333
+      }
+    ]
+  }
+}
